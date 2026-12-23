@@ -1,2 +1,3 @@
-# steadhour
-Privacy policy for the Steadhour app
+# Steadhour
+
+Privacy policy for the Steadhour app: https://soposy.github.io/steadhour/privacy/
