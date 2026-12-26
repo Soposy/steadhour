@@ -29,17 +29,19 @@ footer{margin-top:48px}
 <main>
 <section id="en" lang="en">
 <h1>Steadhour privacy policy</h1>
-<p class="meta">Last updated: December 23, 2026 · <a href="#de">Deutsch</a></p>
+<p class="meta">Last updated: December 26, 2026 · <a href="#de">Deutsch</a></p>
 <div class="key"><p>Steadhour has no account, no ads and no tracking. Your usage data is processed on your device only. The developer never receives it.</p></div>
 
 <p>Steadhour is an app blocker for Android and iOS, developed by Maximilian Pilartz (“we”).</p>
 
 <h2>What the app processes on your device</h2>
 <ul>
-<li><strong>App usage:</strong> which apps were open and for how long. Steadhour uses this to show your statistics, to send the notifications you turned on, and to notice when a blocked app is opened. Android and iOS record this data themselves. Steadhour only reads it after you allow it.</li>
+<li><strong>App usage:</strong> which apps were open and for how long. Steadhour uses this to show your statistics, to send the notifications you turned on, and to notice when a blocked app is opened. Android and iOS record this data themselves. Steadhour only reads it after you allow it. On Android, Steadhour keeps its own copy of the usage times for up to 400 days, so that the statistics reach further back.</li>
 <li><strong>Installed apps:</strong> on Android, the names and icons of your apps, so that you can choose which ones to block.</li>
-<li><strong>Your settings:</strong> selected apps, the current block, notification times, language and color scheme.</li>
-<li><strong>NFC tags:</strong> the name you give a tag, and a code that lets Steadhour recognize it.</li>
+<li><strong>Your settings:</strong> selected apps, daily limits and other rules, the current block, notification times, language and color scheme.</li>
+<li><strong>NFC tags:</strong> the name you give a tag, and a checksum of the random key that Steadhour writes to the tag. The tag itself only holds this key, nothing about you.</li>
+<li><strong>NFC cards linked by serial number:</strong> only a checksum of the number, calculated with a random value of your device. Steadhour neither stores nor logs the number itself and never writes to these cards. Payment cards and IDs are not linked as far as Steadhour can recognize them.</li>
+<li><strong>Time:</strong> the device clock and how long the device has been running, so that changing the clock does not lift a limit.</li>
 </ul>
 <p>On iOS, Apple’s Screen Time framework provides the statistics. Apple shows them inside the app without handing the usage data to Steadhour.</p>
 
@@ -51,17 +53,25 @@ footer{margin-top:48px}
 <dl>
 <dt>Usage access (Android) or Screen Time (iOS)</dt><dd>Needed for blocking and statistics.</dd>
 <dt>Display over other apps (Android)</dt><dd>Shows the lock screen over a blocked app.</dd>
-<dt>Foreground service and start after reboot (Android)</dt><dd>Keep a running block active until it ends.</dd>
+<dt>Foreground service and start after reboot (Android)</dt><dd>Keep blocks and daily limits active, also after a restart.</dd>
 <dt>Notifications</dt><dd>Daily summary and alerts about long use. Optional.</dd>
-<dt>NFC</dt><dd>Writes and reads your own unlock tag. Optional.</dd>
+<dt>NFC</dt><dd>Writes, reads and erases your own unlock tag, or reads the serial number of a card you link. Optional.</dd>
 </dl>
 <p>You can withdraw every permission in your phone’s settings. Without usage access or Screen Time, blocking and statistics do not work.</p>
 
 <h2>Storage and deletion</h2>
-<p>The data stays on your device until you change it in the app or uninstall Steadhour. Uninstalling removes the data the app has stored. It does not delete the usage history that Android or iOS keeps itself. The code on an NFC tag stays there until you overwrite it.</p>
+<p>The data stays on your device until you change it in the app or uninstall Steadhour. Uninstalling removes the data the app has stored. It does not delete the usage history that Android or iOS keeps itself. The key on an NFC tag stays there until you erase the tag in the app or overwrite it.</p>
 
 <h2>Children</h2>
 <p>Steadhour is made for adults and is not directed at children.</p>
+
+<h2>Controller and your rights</h2>
+<p>The controller is Maximilian Pilartz, reachable at <a href="mailto:apps.soposy@gmail.com">apps.soposy@gmail.com</a>.</p>
+<p>Where personal data is processed, this happens so that the functions you use can work (Art. 6(1)(b) GDPR), with your consent for permissions (a), or based on legitimate interests, for example to answer your request (f). You can withdraw consent at any time.</p>
+<p>You have the right to access, rectification, erasure, restriction, data portability and objection, and you can complain to a data protection authority. We cannot see data that is only on your device. You manage and delete it there yourself.</p>
+
+<h2>This website</h2>
+<p>This page is hosted on GitHub Pages. When you open it, GitHub processes your IP address for technical reasons, see <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>. The page sets no cookies.</p>
 
 <h2>Contact and changes</h2>
 <p>Questions about privacy: <a href="mailto:apps.soposy@gmail.com">apps.soposy@gmail.com</a>. If this policy changes, the new version appears on this page with a new date.</p>
@@ -69,17 +79,19 @@ footer{margin-top:48px}
 
 <section id="de" lang="de">
 <h1>Datenschutzerklärung für Steadhour</h1>
-<p class="meta">Stand: 23. Dezember 2026 · <a href="#en">English</a></p>
+<p class="meta">Stand: 26. Dezember 2026 · <a href="#en">English</a></p>
 <div class="key"><p>Steadhour hat kein Konto, keine Werbung und kein Tracking. Deine Nutzungsdaten werden nur auf deinem Gerät verarbeitet. Der Entwickler erhält sie nie.</p></div>
 
 <p>Steadhour ist ein App-Blocker für Android und iOS, entwickelt von Maximilian Pilartz („wir“).</p>
 
 <h2>Was die App auf deinem Gerät verarbeitet</h2>
 <ul>
-<li><strong>App-Nutzung:</strong> welche Apps wie lange geöffnet waren. Damit zeigt Steadhour deine Statistik, schickt die Benachrichtigungen, die du eingeschaltet hast, und erkennt, wenn eine gesperrte App geöffnet wird. Android und iOS zeichnen diese Daten selbst auf. Steadhour liest sie erst, wenn du es erlaubst.</li>
+<li><strong>App-Nutzung:</strong> welche Apps wie lange geöffnet waren. Damit zeigt Steadhour deine Statistik, schickt die Benachrichtigungen, die du eingeschaltet hast, und erkennt, wenn eine gesperrte App geöffnet wird. Android und iOS zeichnen diese Daten selbst auf. Steadhour liest sie erst, wenn du es erlaubst. Unter Android behält Steadhour eine eigene Kopie der Nutzungszeiten für höchstens 400 Tage, damit die Statistik weiter zurückreicht.</li>
 <li><strong>Installierte Apps:</strong> unter Android Namen und Symbole deiner Apps, damit du auswählen kannst, welche gesperrt werden.</li>
-<li><strong>Deine Einstellungen:</strong> ausgewählte Apps, die laufende Sperre, Zeiten für Benachrichtigungen, Sprache und Farbschema.</li>
-<li><strong>NFC-Tags:</strong> der Name, den du einem Tag gibst, und ein Code, an dem Steadhour ihn erkennt.</li>
+<li><strong>Deine Einstellungen:</strong> ausgewählte Apps, Tageslimits und andere Regeln, die laufende Sperre, Zeiten für Benachrichtigungen, Sprache und Farbschema.</li>
+<li><strong>NFC-Tags:</strong> der Name, den du einem Tag gibst, und eine Prüfsumme des zufälligen Schlüssels, den Steadhour auf den Tag schreibt. Auf dem Tag selbst steht nur dieser Schlüssel, nichts über dich.</li>
+<li><strong>NFC-Karten über die Seriennummer:</strong> nur eine Prüfsumme der Nummer, berechnet mit einem Zufallswert deines Geräts. Die Nummer selbst wird weder gespeichert noch protokolliert, und Steadhour beschreibt solche Karten nie. Bezahlkarten und Ausweise werden nicht verbunden, soweit Steadhour sie erkennt.</li>
+<li><strong>Uhrzeit:</strong> die Uhr des Geräts und wie lange es schon läuft, damit das Verstellen der Uhr kein Limit aufhebt.</li>
 </ul>
 <p>Unter iOS liefert Apples Bildschirmzeit die Statistik. Apple zeigt sie in der App an, ohne die Nutzungsdaten an Steadhour weiterzugeben.</p>
 
@@ -91,17 +103,25 @@ footer{margin-top:48px}
 <dl>
 <dt>Nutzungsdatenzugriff (Android) oder Bildschirmzeit (iOS)</dt><dd>Nötig für Sperren und Statistik.</dd>
 <dt>Über anderen Apps einblenden (Android)</dt><dd>Zeigt den Sperrbildschirm über einer gesperrten App.</dd>
-<dt>Vordergrunddienst und Start nach Neustart (Android)</dt><dd>Halten eine laufende Sperre bis zu ihrem Ende aktiv.</dd>
+<dt>Vordergrunddienst und Start nach Neustart (Android)</dt><dd>Halten Sperren und Tageslimits aktiv, auch nach einem Neustart.</dd>
 <dt>Benachrichtigungen</dt><dd>Tägliche Zusammenfassung und Hinweise bei langer Nutzung. Freiwillig.</dd>
-<dt>NFC</dt><dd>Beschreibt und liest deinen eigenen Tag zum Entsperren. Freiwillig.</dd>
+<dt>NFC</dt><dd>Beschreibt, liest und leert deinen eigenen Tag zum Entsperren oder liest die Seriennummer einer Karte, die du verbindest. Freiwillig.</dd>
 </dl>
 <p>Du kannst jede Berechtigung in den Einstellungen deines Telefons entziehen. Ohne Nutzungsdatenzugriff oder Bildschirmzeit funktionieren Sperren und Statistik nicht.</p>
 
 <h2>Speicherung und Löschung</h2>
-<p>Die Daten bleiben auf deinem Gerät, bis du sie in der App änderst oder Steadhour deinstallierst. Beim Deinstallieren werden die von der App gespeicherten Daten entfernt. Der Nutzungsverlauf, den Android oder iOS selbst führt, wird dadurch nicht gelöscht. Der Code auf einem NFC-Tag bleibt dort, bis du den Tag überschreibst.</p>
+<p>Die Daten bleiben auf deinem Gerät, bis du sie in der App änderst oder Steadhour deinstallierst. Beim Deinstallieren werden die von der App gespeicherten Daten entfernt. Der Nutzungsverlauf, den Android oder iOS selbst führt, wird dadurch nicht gelöscht. Der Schlüssel auf einem NFC-Tag bleibt dort, bis du den Tag in der App leerst oder überschreibst.</p>
 
 <h2>Kinder</h2>
 <p>Steadhour ist für Erwachsene gemacht und richtet sich nicht an Kinder.</p>
+
+<h2>Verantwortlicher und deine Rechte</h2>
+<p>Verantwortlich ist Maximilian Pilartz, erreichbar unter <a href="mailto:apps.soposy@gmail.com">apps.soposy@gmail.com</a>.</p>
+<p>Soweit personenbezogene Daten verarbeitet werden, geschieht das, damit die von dir genutzten Funktionen arbeiten (Art. 6 Abs. 1 lit. b DSGVO), mit deiner Einwilligung bei Freigaben (lit. a) oder aus berechtigtem Interesse, etwa um deine Anfrage zu beantworten (lit. f). Eine Einwilligung kannst du jederzeit widerrufen.</p>
+<p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch und kannst dich bei einer Datenschutzbehörde beschweren. Daten, die nur auf deinem Gerät liegen, können wir nicht einsehen. Du verwaltest und löschst sie dort selbst.</p>
+
+<h2>Diese Webseite</h2>
+<p>Diese Seite liegt bei GitHub Pages. Beim Aufruf verarbeitet GitHub technisch bedingt deine IP-Adresse, siehe <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>. Die Seite setzt keine Cookies.</p>
 
 <h2>Kontakt und Änderungen</h2>
 <p>Fragen zum Datenschutz: <a href="mailto:apps.soposy@gmail.com">apps.soposy@gmail.com</a>. Wenn sich diese Erklärung ändert, steht die neue Fassung mit neuem Datum auf dieser Seite.</p>
